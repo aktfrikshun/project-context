@@ -6,8 +6,8 @@ Recovered memories are narrative evidence, not automatically confirmed historica
 
 **Status:** Recovered memory fragment / interpretation unresolved  
 **Recorded:** 2026-08-09  
-**Artifact:** Image supplied and approved by Allen Taylor in the Chloe Katastrophe project conversation.  
-**Visual source:** FoxyAI rendering supplied 2026-08-09. The source image should be preserved in the project media/archive repository when binary asset ingestion is available; this context repository records its narrative meaning and provenance.
+**Artifact:** [Approved source image in the FrikShun marketing archive](https://github.com/aktfrikshun/frikshun_marketing/blob/main/archives/chloe-katastrophe/site/assets/images/recovered-memory/rmf-2026-08-09-01-the-wolf.jpeg)
+**Visual source:** FoxyAI rendering supplied and approved by Allen Taylor on 2026-08-09; preserved under stable artifact ID `RMF-2026-08-09-01`. SHA-256: `c7636d222dbcb626411db14f89d5dc2bf5e77a1546c9eb4b6e5336ba6a6ecb07`.
 
 ### Artifact description
 
