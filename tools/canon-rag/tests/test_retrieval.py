@@ -69,6 +69,22 @@ def test_exact_anatomy_beats_generic_cyberpunk_similarity() -> None:
     assert specification[0]["final_score"] > generic["final_score"]
 
 
+def test_explicit_document_name_promotes_its_relevant_sections() -> None:
+    corpus = records()
+    results = search(
+        corpus,
+        "Generate a Questions from the Echo post about time souls and parallel selves",
+        SearchOptions(limit=20),
+    )
+    matching_sections = [
+        result
+        for result in results
+        if result["path"] == "projects/chloekatastrophe/experience/questions-from-the-echo.md"
+    ]
+    assert any("precise circumstances of Gregor's death" in str(result["text"]) for result in matching_sections)
+    assert all(float(result["scores"]["title_match"]) > 0 for result in matching_sections)
+
+
 def test_generated_and_deprecated_require_explicit_filters() -> None:
     corpus = records()
     normal = search(corpus, "emerald eyes porcelain skin", SearchOptions(limit=50))

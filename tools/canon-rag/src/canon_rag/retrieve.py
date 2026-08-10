@@ -63,6 +63,27 @@ def _bm25(records: list[dict[str, object]], query_terms: list[str]) -> list[floa
     return [score / maximum for score in scores]
 
 
+def _title_match(query_terms: list[str], title: str) -> float:
+    """Reward a query that explicitly names a document, including a title prefix."""
+    title_terms = tokens(title)
+    if len(query_terms) < 3 or len(title_terms) < 3:
+        return 0.0
+    longest = 0
+    for query_start in range(len(query_terms)):
+        for title_start in range(len(title_terms)):
+            length = 0
+            while (
+                query_start + length < len(query_terms)
+                and title_start + length < len(title_terms)
+                and query_terms[query_start + length] == title_terms[title_start + length]
+            ):
+                length += 1
+            longest = max(longest, length)
+    if longest < 3 or longest / len(title_terms) < 0.5:
+        return 0.0
+    return min(1.0, longest / len(title_terms))
+
+
 def search(
     records: Iterable[dict[str, object]],
     query: str,
@@ -87,6 +108,7 @@ def search(
         )
     ]
     lexical = _bm25(candidates, tokens(query))
+    query_terms = tokens(query)
     query_vector = embedder.embed(query)
     scored: list[dict[str, object]] = []
     for record, lexical_score in zip(candidates, lexical):
@@ -94,6 +116,7 @@ def search(
         semantic_score = max(0.0, cosine(query_vector, vector if isinstance(vector, list) else embedder.embed(str(record.get("text", "")))))
         authority = str(record.get("authority", "current_guidance"))
         authority_score = int(record.get("authority_score", AUTHORITY_SCORE.get(authority, 0))) / 600
+        title_match = _title_match(query_terms, str(record.get("title", "")))
         exact_anatomy = sum(
             phrase in query.casefold() and phrase in str(record.get("text", "")).casefold()
             for phrase in ("left arm", "left leg", "artificial eye", "right arm", "right leg")
@@ -106,12 +129,20 @@ def search(
             continuity_bonus = 0.75
         elif not cyber_query and any(term in query.casefold() for term in ("ordinary chloe", "generate", "appearance", "visual")) and path.endswith("assets/chloe-model-v1/MODEL_CARD.md"):
             continuity_bonus = 0.35
-        final = 0.55 * lexical_score + 0.25 * semantic_score + 0.20 * authority_score + 0.10 * exact_anatomy + continuity_bonus
+        final = (
+            0.55 * lexical_score
+            + 0.25 * semantic_score
+            + 0.20 * authority_score
+            + 0.20 * title_match
+            + 0.10 * exact_anatomy
+            + continuity_bonus
+        )
         result = dict(record)
         result["scores"] = {
             "lexical": round(lexical_score, 6),
             "semantic": round(semantic_score, 6),
             "authority": round(authority_score, 6),
+            "title_match": round(title_match, 6),
             "exact_anatomy": exact_anatomy,
             "continuity": continuity_bonus,
         }
