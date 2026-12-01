@@ -15,6 +15,8 @@ Chloe Live is a proposed Ruby on Rails prototype for having a real-time audiovis
 
 Complete one short browser call that demonstrates Chloe’s conversational behavior. The user can start a session, toggle their camera, speak with Chloe across several turns, end the call, and start another session.
 
+See the [Nuance Labs MVP handoff](nuance-mvp.md) for account setup, persona auditions, and the Rails implementation.
+
 ## Conversation requirements
 
 - Allow pauses and give the user time to think.
