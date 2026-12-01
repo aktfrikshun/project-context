@@ -41,9 +41,9 @@ Allen Taylor (`@aktfrikshun`) owns and maintains Chloe Connect. He maintains the
 **Outcome:** Both fresh sessions met the response criteria. Chloe and Codex identified the same handoff milestone, cited this overview and ADR-0001, and reported open questions without a project recap.
 
 - **Chloe:** Used authenticated GitHub access to find the overview through the project registry and follow its link to ADR-0001.
-- **Codex:** Reported retrieving the relevant documents from GitHub’s `main` branch after its sandbox blocked a local checkout refresh. The response did not confirm discovery through the project registry.
+- **Codex:** Reported retrieving the relevant documents from GitHub’s `main` branch after its sandbox blocked a local checkout refresh. The initial response left registry discovery unverified. In a follow-up fresh session, Codex used authenticated GitHub access on `main`, found the `chloe-connect` entry in the [project registry](../README.md#registry), followed its overview link, and read ADR-0001 from the overview.
 
-**Follow-up:** Confirm the registry lookup in a fresh Codex run to complete verification of the retrieval workflow. Keep custom retrieval tooling outside this milestone and revisit it if repeated runs reveal recurring friction.
+**Milestone status:** The initial handoff verification is complete. Reliability across repeated fresh sessions remains open. Custom retrieval tooling is deferred and can be revisited if repeated runs reveal recurring friction.
 
 ## Applicable shared guidance
 
