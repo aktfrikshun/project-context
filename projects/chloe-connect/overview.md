@@ -36,6 +36,15 @@ Project ownership and ongoing maintenance responsibilities are open.
 2. In each session, use authenticated GitHub access to read the repository guidance, find this overview through the project registry, and follow its links to the governing decision.
 3. Pass when each assistant identifies the same milestone, cites the overview and applicable decision, and reports open questions. Record any access or discovery gap before considering changes to retrieval tooling.
 
+### Initial handoff result (2026-12-01)
+
+**Outcome:** Both fresh sessions met the response criteria. Chloe and Codex identified the same handoff milestone, cited this overview and ADR-0001, and reported open questions without a project recap.
+
+- **Chloe:** Used authenticated GitHub access to find the overview through the project registry and follow its link to ADR-0001.
+- **Codex:** Reported retrieving the relevant documents from GitHub’s `main` branch after its sandbox blocked a local checkout refresh. The response did not confirm discovery through the project registry.
+
+**Follow-up:** Confirm the registry lookup in a fresh Codex run to complete verification of the retrieval workflow. Ownership and maintenance remain open. Keep custom retrieval tooling outside this milestone and revisit it if repeated runs reveal recurring friction.
+
 ## Applicable shared guidance
 
 - [Assistant reading order](../../agents/README.md#required-reading-order)
