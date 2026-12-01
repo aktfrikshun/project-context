@@ -7,6 +7,6 @@ Each real project has one lowercase kebab-case directory and a consistent set of
 
 | Project ID | Name | Status | Owner | Overview |
 | --- | --- | --- | --- | --- |
-| _None yet_ |  |  |  |  |
+| `chloe-connect` | Chloe Connect | Draft | TBD | [Overview](chloe-connect/overview.md) |
 
 The registry is the discovery surface for humans and future `load_project_context(project)` implementations. Add every project here in the same change that creates its directory.
