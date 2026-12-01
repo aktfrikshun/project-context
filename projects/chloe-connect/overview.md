@@ -1,7 +1,7 @@
 ---
 title: Chloe Connect overview
 status: draft
-owners: []
+owners: [aktfrikshun]
 tags: [project-overview]
 ---
 
@@ -28,7 +28,7 @@ The first milestone is a repeatable project handoff in Chloe and Codex. Each ass
 
 ## Stakeholders and ownership
 
-Project ownership and ongoing maintenance responsibilities are open.
+Allen Taylor (`@aktfrikshun`) owns and maintains Chloe Connect. He maintains the project documentation and reviews changes to it.
 
 ## First workflow
 
@@ -43,7 +43,7 @@ Project ownership and ongoing maintenance responsibilities are open.
 - **Chloe:** Used authenticated GitHub access to find the overview through the project registry and follow its link to ADR-0001.
 - **Codex:** Reported retrieving the relevant documents from GitHub’s `main` branch after its sandbox blocked a local checkout refresh. The response did not confirm discovery through the project registry.
 
-**Follow-up:** Confirm the registry lookup in a fresh Codex run to complete verification of the retrieval workflow. Ownership and maintenance remain open. Keep custom retrieval tooling outside this milestone and revisit it if repeated runs reveal recurring friction.
+**Follow-up:** Confirm the registry lookup in a fresh Codex run to complete verification of the retrieval workflow. Keep custom retrieval tooling outside this milestone and revisit it if repeated runs reveal recurring friction.
 
 ## Applicable shared guidance
 
@@ -56,6 +56,5 @@ Project ownership and ongoing maintenance responsibilities are open.
 
 ## Known unknowns
 
-- Who will own and maintain Chloe Connect?
 - Can both assistants reliably locate the canonical repository and retrieve project context in a fresh session?
 - Does the handoff expose recurring retrieval friction that warrants a Model Context Protocol (MCP) tool?
