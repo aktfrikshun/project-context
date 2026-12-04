@@ -9,5 +9,6 @@ Each real project has one lowercase kebab-case directory and a consistent set of
 | --- | --- | --- | --- | --- |
 | `chloe-connect` | Chloe Connect | Draft | Allen Taylor (`@aktfrikshun`) | [Overview](chloe-connect/overview.md) |
 | `chloe-live` | Chloe Live | Draft | TBD | [Overview](chloe-live/overview.md) |
+| `frikshun` | FrikShun LLC | active | Allen Taylor | [Overview](frikshun/overview.md) |
 
 The registry is the discovery surface for humans and future `load_project_context(project)` implementations. Add every project here in the same change that creates its directory.
