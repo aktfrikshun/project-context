@@ -38,6 +38,12 @@ See the [Nuance Labs MVP handoff](nuance-mvp.md) for account setup, persona audi
 - Cross-session memory, automated context synchronization, and broader integrations.
 - Loading project context from [Chloe Connect](../chloe-connect/overview.md) during calls. Revisit after the initial call experience is validated.
 
+## Development setup
+
+The prototype has a local Git repository at `~/src/chloe-live` on `main`. No remote has been configured for the prototype repository.
+
+Set `NUANCE_API_KEY` in the project’s local `.env` file. Git ignores `.env`. The planned Rails server uses the credential for session setup so the browser never receives the API key.
+
 ## Stakeholders and ownership
 
 Ownership and maintenance for Chloe Live are open.
