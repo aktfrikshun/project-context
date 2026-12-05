@@ -41,6 +41,12 @@ A controlled comparison lowered reference strength from 0.95 to 0.80 using the s
 
 A third take explicitly requested a glance, a small turn, a return to camera, and a half-smile. It also used fewer frames and fewer sampling steps, so it was a separate performance probe. The 33-frame take completed in 132.68 seconds. Sampled frames showed more small facial changes and a late eyelid closure while remaining recognizable. The full directed action remains unproven. Use an approved three-quarter starting reference for the next controlled turn test. Keep these diagnostic takes outside the production edit until a take passes both identity and performance review.
 
+## Fluid-motion proof
+
+A local LTX take guided by approved Chloe Model v1 three-quarter and front-facing portraits produced a readable continuous turn in a locked close-up. It contains 57 native frames at 384 × 576 and 24 fps, with no frame interpolation. ComfyUI completed the guided take in 151.50 seconds on the M1 Max. A comparable single-reference take remained at three-quarter. The outputs are local working files.
+
+The guided take remains recognizable. It reaches the front pose late and shows some softness around the eyes. This proves the portrait turn at diagnostic resolution. The Santa production shot still needs the scene plate, dialogue alignment, and an editorial hold at the end of the turn.
+
 ## Open inputs
 
 Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
