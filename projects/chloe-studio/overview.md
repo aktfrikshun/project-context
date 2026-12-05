@@ -2,7 +2,7 @@
 title: Chloe Studio overview
 status: active
 owners: [aktfrikshun]
-last_reviewed: 2026-12-04
+last_reviewed: 2026-12-05
 tags: [project-overview, music-video, production]
 ---
 
@@ -62,3 +62,17 @@ The verified export is 1920 × 1080 at exact 24 fps with 6,998 consecutive video
 ## Open inputs
 
 Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
+
+## Owner review and next direction (2026-12-05)
+
+The full motion cut passed technical export checks but failed artistic acceptance: the owner observed clay-like characters, disturbing feature morphing during movement, and unnatural interactions. Do not equate successful rendering or audio parity with cinematic quality. Retain the lyric cut as a fallback and the motion cut as a rejected experiment.
+
+Owner-directed next phase: investigate a dedicated local video-generation engine on the planned upgraded workstation, using downloadable low/no-license-cost models that accept reference images and shot instructions. Preserve the shot-based production pipeline and evaluate models before committing to training or hardware purchases.
+
+- Candidate families (proposed, versions and commercial licenses to verify): Wan image-to-video, Animate and audio-driven variants; newer LTX video models; HunyuanVideo image-to-video. Compare reference conditioning, motion transfer, and audio-driven performance.
+- Benchmark five repeatable shots: head turn and smile, natural walk, object interaction, singing phrase, and two-character interaction. Score identity, anatomy, temporal consistency, natural motion, prompt adherence, audio alignment where applicable, render time, VRAM, and cost per approved second. Review at normal playback speed; reject morphing even if the export is technically valid.
+- Start with unmodified foundation models and motion-reference controls. If identity remains inadequate, experiment with character-specific LoRA fine-tuning using approved Chloe Model v1 images and rights-cleared natural-motion clips. A starting dataset of 50–100 curated images is a hypothesis, not a requirement. Keep rejected morphing footage out of training data. Training a foundation model from scratch is not the plan.
+- Proposed workstation planning targets: NVIDIA CUDA on Ubuntu, 24 GB VRAM minimum planning target and 32–48 GB or more preferred, 64–128 GB RAM, 2–8 TB NVMe. Actual requirements depend on model, precision, resolution, training method and offloading; benchmark before finalizing purchases. Local operation still incurs hardware, electricity and maintenance costs.
+- Codex should eventually orchestrate script-to-shot planning, reference manifests, candidate generation, review gates, and final assembly, keeping model adapters interchangeable and the existing lyric renderer intact.
+
+Next milestone: establish a reproducible benchmark and select a viable local model/workflow after workstation availability. Model selection, fine-tuning, hardware configuration and implementation remain proposed; no purchase, download or training is authorized by this note.
