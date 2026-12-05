@@ -47,6 +47,12 @@ A local LTX take guided by approved Chloe Model v1 three-quarter and front-facin
 
 The guided take remains recognizable. It reaches the front pose late and shows some softness around the eyes. This proves the portrait turn at diagnostic resolution. The Santa production shot still needs the scene plate, dialogue alignment, and an editorial hold at the end of the turn.
 
+## Cinematic Working Cut 01
+
+The opening now contains two native 24 fps motion inserts generated locally from clean Lyric Cut v2 artwork. The Santa reaction replaces picture frames 72–191. The bat-cookie reveal replaces frames 342–431 and is played in reverse so Chloe lifts her gaze to camera. Both inserts hold briefly before cutting to the next distinct slide. The existing subtitle cues were redrawn over the inserts. The spoken audio comes from the verified remastered WAV, and the shots are unsynchronized reaction coverage.
+
+There is a 22-second opening review and a full 291.600-second working cut at 1920 × 1080, 24 fps, and 48 kHz audio. The full cut matches the lyric baseline's 6,998 video frames, and five audio comparisons against the master found no detectable offset. The full cut retains the remaining Lyric Cut picture outside the opening replacements. Its SHA-256 is `101495c07d352db4046aa2bc0a8df5fe464720ab2305e5d3352fdfccac60d4a8`. The renders, editor, and shot workflow files live in the Creator OS working copy.
+
 ## Open inputs
 
 Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
