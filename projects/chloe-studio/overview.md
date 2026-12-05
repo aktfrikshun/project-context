@@ -53,6 +53,12 @@ The opening now contains two native 24 fps motion inserts generated locally from
 
 There is a 22-second opening review and a full 291.600-second working cut at 1920 × 1080, 24 fps, and 48 kHz audio. The full cut matches the lyric baseline's 6,998 video frames, and five audio comparisons against the master found no detectable offset. The full cut retains the remaining Lyric Cut picture outside the opening replacements. Its SHA-256 is `101495c07d352db4046aa2bc0a8df5fe464720ab2305e5d3352fdfccac60d4a8`. The renders, editor, and shot workflow files live in the Creator OS working copy.
 
+## Full cinematic motion cut
+
+The full *Santa, I've Been Me – Cinematic Edition* is ready for review. The edit uses 75 locally generated motion takes from existing artwork across the opening, kitchen, verses, choruses, dance, and farewell. The 69 additional slide takes all completed. Usable frame ranges were selected per take where facial or prop continuity deteriorated. The original title and closing cards are retained.
+
+The verified export is 1920 × 1080 at exact 24 fps with 6,998 consecutive video frames and the complete 291.600-second remastered soundtrack at 48 kHz. A full decode passed and nine audio comparisons found no detectable offset against the WAV master. Its SHA-256 is `fd1b56fb3ca17e5c5152170de191280b6d32be7dc8ed491be6a74c9221d9e4d1`. The export, ComfyUI workflows, shot directions, and edit tools are in the local Creator OS working copy. This cut preserves the lyric cues and uses unsynchronized character motion against the original mastered audio.
+
 ## Open inputs
 
 Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
