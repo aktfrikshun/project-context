@@ -14,7 +14,7 @@ Chloe Studio extends the existing lyric-video workflow into shot-based cinematic
 
 Build a reviewable proof reel for *Santa, I've Been Me – Cinematic Edition*. Prove Chloe's identity through a turn and expression change in the Santa opening, complete one kitchen action insert, and assess one aligned singing phrase. Render short takes individually and preserve the song's original timing.
 
-The Lyric Cut v2 baseline is 291.600 seconds, 1920 × 1080 at 24 fps, with H.264 video and 48 kHz AAC audio. Its SHA-256 is `f4a932184a2534ecb175200e83a1d4764d8733085cd787d07b857e0af18d7abf`. The export and SRT are available in the Creator OS working copy. The original render recipe and source master still need verification.
+The Lyric Cut v2 baseline is 291.600 seconds, 1920 × 1080 at 24 fps, with H.264 video and 48 kHz AAC audio. Its SHA-256 is `f4a932184a2534ecb175200e83a1d4764d8733085cd787d07b857e0af18d7abf`. The export and SRT are available in the Creator OS working copy. The original render recipe still needs verification. The remastered WAV is 291.600 seconds at 48 kHz stereo. Four waveform comparisons spanning the song found no detectable offset against the Lyric Cut. Its SHA-256 is `8290ae55b570500a1233105b87b94fc960547153f229fa707e59fb8993a51caf`.
 
 ## Identity and handoff
 
@@ -29,6 +29,12 @@ Use the [Chloe Connect protocol](../chloe-connect/overview.md) to check the mile
 - Keep cinematic generation separate from the lyric render path. The proposed worker interface should let a Mac, Ubuntu host, or GPU worker execute a pinned workflow and return reviewable candidates.
 - Evaluate the target of $0–$10 incremental cost per video using cost per approved second, including rejected takes. Large model downloads, paid compute, and commercial generation require authorization.
 
+## First local identity diagnostic
+
+On 2026-12-04, ComfyUI 0.26.0 completed an LTX-Video 2B v0.9.5 diagnostic on Apple M1 Max with Metal MPS in 287.37 seconds. The output contains 49 portrait frames at 512 × 768 and 12 fps. It used the approved Chloe Model v1 front headshot, verified against its Git LFS checksum. No hosted generation or paid compute was used.
+
+The sampled frames retained a recognizable face with some loss of skin detail. The take was effectively static, so the turn and half-smile are still unproven. Use the current take as the high-reference-strength control and test a lower conditioning strength with the same start image and seed before attempting the full Santa shot. The clip and workflow are production working files.
+
 ## Open inputs
 
-Locate the original song master, isolated vocals, and kitchen footage. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
+Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
