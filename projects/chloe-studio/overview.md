@@ -35,6 +35,12 @@ On 2026-12-04, ComfyUI 0.26.0 completed an LTX-Video 2B v0.9.5 diagnostic on App
 
 The sampled frames retained a recognizable face with some loss of skin detail. The take was effectively static, so the turn and half-smile are still unproven. Use the current take as the high-reference-strength control and test a lower conditioning strength with the same start image and seed before attempting the full Santa shot. The clip and workflow are production working files.
 
+## Motion follow-up
+
+A controlled comparison lowered reference strength from 0.95 to 0.80 using the same seed, headshot, and low-motion prompt. The 49-frame take completed in 274.51 seconds. Both takes remained effectively static, and the original diagnostic prompt explicitly excluded a head turn.
+
+A third take explicitly requested a glance, a small turn, a return to camera, and a half-smile. It also used fewer frames and fewer sampling steps, so it was a separate performance probe. The 33-frame take completed in 132.68 seconds. Sampled frames showed more small facial changes and a late eyelid closure while remaining recognizable. The full directed action remains unproven. Use an approved three-quarter starting reference for the next controlled turn test. Keep these diagnostic takes outside the production edit until a take passes both identity and performance review.
+
 ## Open inputs
 
 Locate the isolated vocals and kitchen source footage. A cookie tray still is available as a lighting and prop reference. Establish exact lyric cue points against the master before approving an edit. Confirm the Rails application boundary before adding timeline storage or UI.
