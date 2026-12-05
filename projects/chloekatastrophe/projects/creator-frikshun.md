@@ -29,3 +29,13 @@ Creator never receives submitter email, notification preferences, private modera
 Important sources: `README.md`, `AGENTS.md`, `docs/fan-engagement-cadence.md`, `docs/chloe_tiktok_series/series-bible.md`, and `frikshun_creator/services/`.
 
 Promote durable workflow/status rules; keep credentials, adapter configuration, exact models, endpoints, and operational commands project-specific.
+
+## Music release sequencing and rights checks
+
+Owner-approved workflow (2026-12-05): publish official music videos and promotional clips to Facebook, Instagram, TikTok, and YouTube before distributing the recording to streaming services through DistroKid. After distribution, promote streaming links and verify that original social publications remain accessible and audible.
+
+Observed issue: streaming-first releases have repeatedly resulted in copyright restrictions on the artist's own social uploads. Automated audio fingerprinting or distributor rights-management enrollment is a plausible explanation, not a confirmed cause. Social-first sequencing is a precaution, not protection against retroactive claims.
+
+Before distribution, review rights-management enrollment, account/video allowlisting, and opt-out options. Preserve release identifiers, official post URLs, distribution settings, and claim notices in the private release ledger. Do not assume allowlisting is available across platforms or disable monetization without owner approval.
+
+Open follow-up: the owner will investigate DistroKid allowlisting while publishing *Santa, I've Been Me*. Record verified platform-specific capabilities and claim-resolution procedures when confirmed. No distributor settings have been verified or changed by this documentation update.
