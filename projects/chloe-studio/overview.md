@@ -2,7 +2,7 @@
 title: Chloe Studio overview
 status: active
 owners: [aktfrikshun]
-last_reviewed: 2026-12-05
+last_reviewed: 2026-12-06
 tags: [project-overview, music-video, production]
 ---
 
@@ -12,7 +12,7 @@ Chloe Studio extends the existing lyric-video workflow into shot-based cinematic
 
 ## Current milestone
 
-Build a reviewable proof reel for *Santa, I've Been Me – Cinematic Edition*. Prove Chloe's identity through a turn and expression change in the Santa opening, complete one kitchen action insert, and assess one aligned singing phrase. Render short takes individually and preserve the song's original timing.
+For the next song, build a lyric cut around approved stills and add a few short action shots. Use visible singing sparingly and review every singing shot against the master before keeping it. See [Approved production approach](#approved-production-approach-2026-12-06).
 
 The Lyric Cut v2 baseline is 291.600 seconds, 1920 × 1080 at 24 fps, with H.264 video and 48 kHz AAC audio. Its SHA-256 is `f4a932184a2534ecb175200e83a1d4764d8733085cd787d07b857e0af18d7abf`. The export and SRT are available in the Creator OS working copy. The original render recipe still needs verification. The remastered WAV is 291.600 seconds at 48 kHz stereo. Four waveform comparisons spanning the song found no detectable offset against the Lyric Cut. Its SHA-256 is `8290ae55b570500a1233105b87b94fc960547153f229fa707e59fb8993a51caf`.
 
@@ -76,3 +76,15 @@ Owner-directed next phase: investigate a dedicated local video-generation engine
 - Codex should eventually orchestrate script-to-shot planning, reference manifests, candidate generation, review gates, and final assembly, keeping model adapters interchangeable and the existing lyric renderer intact.
 
 Next milestone: establish a reproducible benchmark and select a viable local model/workflow after workstation availability. Model selection, fine-tuning, hardware configuration and implementation remain proposed; no purchase, download or training is authorized by this note.
+
+
+## Approved production approach (2026-12-06)
+
+Allen approved a still-led music video format for the next song. Build the edit around approved Chloe Model v1 artwork and the original mastered track. Select a few moments where a short action shot advances the story or lands a musical beat. Check identity, hands, props, and continuity at normal playback speed before adding a take to the edit.
+
+- Use Foxy Image to Video when an approved opening still already establishes Chloe's face, wardrobe, framing, and lighting. The short chorus tests held those details more consistently across takes. The prompt-only kitchen test also produced a fluid, usable reaction shot. Keep the original master as the final soundtrack.
+- Use visible singing close-ups very sparingly. The Foxy lyric prompts produced the intended words, but the generated phrasing varied against the master even with an image reference. Review the picture against the exact vocal phrase. If timing drifts, use the original vocal stem to drive a separate sync test, choose a cutaway, or use the still.
+- Foxy's browser workflow is available for eligible work with the fictional Chloe 18+ character. Assess each request under the selected provider's rules. A refusal from one provider does not determine another provider's eligibility. Foxy support confirmed that real-model characters cannot be operated from Allen's account, and that Foxy does not offer a rendering API for this workflow.
+- Keep provider tests short and within Allen's approved credit budget. If a submitted form clears an attachment or gives ambiguous feedback, verify the Gallery and credit balance before retrying. The image-to-video test produced two takes and charged 40 credits after an ambiguous submission was retried against a 20-credit test approval.
+
+Local model evaluation remains a separate development track. The accepted format for the next release can proceed with the existing lyric editor and a small number of reviewed motion clips.
