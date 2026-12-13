@@ -128,9 +128,42 @@ def test_mcp_surface_is_stable(tmp_path: Path, monkeypatch) -> None:
     store.publish(stage, "mcp-revision")
     service = CanonService(ROOT, tmp_path / "index")
     assert {tool["name"] for tool in tool_definitions()} == {
-        "load_project_context", "search_knowledge", "get_source", "get_asset", "get_canon_revision", "explain_retrieval"
+        "load_project_context", "search_knowledge", "get_source", "get_asset", "get_asset_image", "get_canon_revision", "explain_retrieval"
     }
     response = call(service, "explain_retrieval", {"project": "chloekatastrophe", "query": "Cybernetic Chloe"})
     assert response["results"]
     assert response["policy"]["status_discipline"] == "section markers override document-level defaults"
     assert response["policy"]["index_status_counts"]["unresolved"] > 0
+
+
+def test_mcp_returns_verified_canonical_image(tmp_path: Path, monkeypatch) -> None:
+    import base64
+    import hashlib
+    from canon_rag.mcp_server import asset_image_content
+
+    monkeypatch.setenv("CANON_SOURCE_REVISION", "image-revision")
+    store = FileIndexStore(tmp_path / "index")
+    stage = store.stage()
+    write_artifacts(ROOT, stage)
+    store.publish(stage, "image-revision")
+    service = CanonService(ROOT, tmp_path / "index")
+    _, indexed = service._records()
+    approved = [
+        record for record in indexed
+        if record.get("record_type") == "asset"
+        and record.get("status") in {"approved", "complete", "accepted"}
+        and record.get("authority") == "accepted_canon"
+        and "/chloe-model-v1/" in str(record.get("path"))
+        and str(record.get("path")).lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+    ]
+    assert approved
+    record = approved[0]
+    content = asset_image_content(service, {
+        "project": "chloekatastrophe",
+        "asset_id": record["asset_id"],
+        "commit_sha": "image-revision",
+    })
+    assert content[1]["type"] == "image"
+    data = base64.b64decode(content[1]["data"])
+    assert data == (ROOT / str(record["path"])).read_bytes()
+    assert hashlib.sha256(data).hexdigest() == record["source_sha256"]
