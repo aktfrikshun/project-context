@@ -30,6 +30,16 @@ Chloe rarely over-performs emotion. Her expressions are subtle, restrained, and 
 - Character Turnaround: body proportions, height, posture, silhouette, anatomy continuity.
 - Performance Core: neutral observation, dry half-smile, soft smile, curiosity, melancholy, determination, quiet hope, listening, remembering, controlled anger.
 
+## Direct visual references
+
+These JPEGs are available from GitHub's raw file view and from a standard checkout. The four face masters are full-frame JPEG exports from the approved PNGs, at their original dimensions. The master contact sheet is an exact copy of the approved JPEG. The source paths are recorded in [manifest.json](manifest.json).
+
+- [Face Master · Front](references/001_front_headshot_v1.jpg)
+- [Face Master · Three Quarter](references/002_three_quarter_left_v1.jpg)
+- [Face Master · Left Profile](references/003_left_profile_v1.jpg)
+- [Face Master · Right Profile](references/004_right_profile_v1.jpg)
+- [Master contact sheet](references/chloe_model_v1.jpg)
+
 ## Production Guidelines
 
 Use Chloe Model v1 as the top-level reference package for every downstream visual task. Preserve facial identity and body proportions exactly unless a future approved milestone supersedes this release. When requesting a performance state, prefer the registry key, such as `performance = curiosity` or `performance = determination`, instead of rewriting expression guidance from scratch.

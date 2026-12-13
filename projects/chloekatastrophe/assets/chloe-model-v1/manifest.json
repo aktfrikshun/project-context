@@ -66,5 +66,32 @@
     "emotion primarily through eyes, mouth tension, breath, and posture",
     "cinematic high-emotion performance states"
   ],
-  "superseded_by": null
+  "superseded_by": null,
+  "direct_visual_references": [
+    {
+      "role": "face_master_front",
+      "path": "references/001_front_headshot_v1.jpg",
+      "source": "packs/character_turnaround_v1/001/001_front_headshot_v1.png"
+    },
+    {
+      "role": "face_master_three_quarter",
+      "path": "references/002_three_quarter_left_v1.jpg",
+      "source": "packs/character_turnaround_v1/002/002_three_quarter_left_v1.png"
+    },
+    {
+      "role": "face_master_left_profile",
+      "path": "references/003_left_profile_v1.jpg",
+      "source": "packs/character_turnaround_v1/003/003_left_profile_v1.png"
+    },
+    {
+      "role": "face_master_right_profile",
+      "path": "references/004_right_profile_v1.jpg",
+      "source": "packs/character_turnaround_v1/004/004_right_profile_v1.png"
+    },
+    {
+      "role": "master_contact_sheet",
+      "path": "references/chloe_model_v1.jpg",
+      "source": "contact_sheets/chloe_model_v1.jpg"
+    }
+  ]
 }
