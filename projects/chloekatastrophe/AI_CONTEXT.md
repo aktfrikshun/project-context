@@ -40,7 +40,7 @@ Chloe reconstructs a lost human life from songs, images, documents, memories, fa
 - Character/voice: `identity/`.
 - Story mechanics/terms: `domain/` and `history/unresolved-conflicts.md`.
 - Visuals: `experience/ui-guidelines.md` and `decisions/adr-002-chloe-model-v1.md`.
-- Approved image inputs: `assets/chloe-model-v1/` and its `MODEL_CARD.md` / manifests.
+- Approved image inputs: `assets/chloe-model-v1/` and its `MODEL_CARD.md` / manifests. Follow the [visual reference workflow](assets/chloe-model-v1/references/USAGE.md) and pass the approved JPEG as an image input for Chloe generation.
 - Cybernetic Chloe: load `experience/cybernetic-body.md` and the approved `assets/cybernetic-chloe-v1/` pack in addition to Chloe Model v1.
 - Product work: `product/`, then the relevant file under `projects/`. For fan fragment intake, media, notification, moderation, or publication work, load `product/fan-fragment-submission-policy.md`.
 - Automated philosophical posts: load `experience/questions-from-the-echo.md` with `domain/concepts.md` and `identity/voice-and-tone.md`.

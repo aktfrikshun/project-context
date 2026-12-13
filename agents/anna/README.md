@@ -13,3 +13,5 @@ Read [agent guidance](../README.md) and [context protocol](../context-protocol.m
 ## Operating protocol
 
 Check this index every 30 minutes if supported, otherwise hourly. Use the fastest supported recurring cadence, not overlapping runs. Read linked assignments and relevant project context. Track last processed revision, task state and completed actions in Anna's private task state. Recheck current authorization before external writes. Never repeat completed actions. Report blockers and ask Allen when authority is unclear. Provide concise daily summaries to Allen; share only sanitized durable findings with Chloe through this repository when authorized. Do not store private messages, personal data, credentials or generated activity logs here. Chloe may propose or update assignments within Allen's authorized scope; new permissions require Allen's approval.
+
+For authorized Chloe visual work, follow the [shared visual reference workflow](../../projects/chloekatastrophe/assets/chloe-model-v1/references/USAGE.md). Use the approved image as a visual input and report any missing image-tool capability.

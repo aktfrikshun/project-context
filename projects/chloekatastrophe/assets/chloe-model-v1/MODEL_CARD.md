@@ -32,6 +32,8 @@ Chloe rarely over-performs emotion. Her expressions are subtle, restrained, and 
 
 ## Direct visual references
 
+Follow the [visual reference workflow](references/USAGE.md) when passing the approved images to an image-generation tool.
+
 These JPEGs are available from GitHub's raw file view and from a standard checkout. The four face masters are full-frame JPEG exports from the approved PNGs, at their original dimensions. The master contact sheet is an exact copy of the approved JPEG. The source paths are recorded in [manifest.json](manifest.json).
 
 - [Face Master · Front](references/001_front_headshot_v1.jpg)
