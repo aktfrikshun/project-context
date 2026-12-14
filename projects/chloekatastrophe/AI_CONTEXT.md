@@ -1,5 +1,7 @@
 # Chloe Katastrophe AI Context
 
+For shared Chloe identity, memory, and task coordination, see the [One Chloe consumer interface](architecture/consumer-interface.md).
+
 Read `overview.md` first. This file is the compact baseline, not the sole source of truth. Load relevant detailed documents before changing canon, products, prompts, visuals, or interactions.
 
 ## Baseline

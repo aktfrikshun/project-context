@@ -1,5 +1,7 @@
 # Codex engineering inbox
 
+For shared Chloe identity, memory, and task coordination, see the [One Chloe consumer interface](../../projects/chloekatastrophe/architecture/consumer-interface.md).
+
 Status: proposed coordination mechanism; worker pickup not verified. Follow [agent guidance](../README.md) and [context protocol](../context-protocol.md). This inbox does not launch Codex or grant new permissions.
 
 ## OC-001 — Engineering handoff probe

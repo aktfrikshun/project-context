@@ -1,6 +1,8 @@
 <!-- Purpose: Defines vendor-neutral operating rules for any AI assistant using this knowledge. -->
 # AI assistant guidelines
 
+For shared Chloe identity, memory, and task coordination, see the [One Chloe consumer interface](../projects/chloekatastrophe/architecture/consumer-interface.md).
+
 These instructions apply to ChatGPT, Codex, Claude Code, Cursor, VS Code assistants, Gemini, and other tools. Tool-specific adapter files may point here, but must not replace or contradict this authority.
 
 ## Required reading order

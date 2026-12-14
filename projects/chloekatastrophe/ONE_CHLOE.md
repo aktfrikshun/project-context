@@ -1,5 +1,7 @@
 # One Chloe — coordination initiative
 
+For shared Chloe identity, memory, and task coordination, see the [One Chloe consumer interface](architecture/consumer-interface.md).
+
 Status: proposed implementation roadmap, user-approved objective, 2026-12-13.
 
 Allen wants a single conversational point of collaboration, not manual delegation between ChatGPT, Codex and Anna. Preserve the existing Git canon and approved Chloe Model v1. Do not create competing identity stores.
