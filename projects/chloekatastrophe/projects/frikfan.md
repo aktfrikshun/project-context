@@ -34,6 +34,13 @@ Promotion runs through a retryable background job using a stable source submissi
 
 Owner/admin review routes should remain authenticated and outside the public namespace, for example `admin/chloe/fragment_submissions`. Exact Rails route names and controller organization remain implementation details.
 
+## Ask Chloe and Writers’ Room
+
+- [Ask Chloe](https://fans.frikshun.com/chloe/ask) is the public conversation app. Visitors can ask Chloe questions and get responses grounded in the approved public archive. Use this URL when someone asks where they can talk to Chloe.
+- [Chloe’s Writers’ Room](https://fans.frikshun.com/chloe/writers-room) is the private, room-code-protected collaborator space set up for Greg’s interview with Chloe. Approved collaborators enter their code on the page.
+
+Both pages loaded on 2026-12-15. Verification covered the public question form and the private room-code prompt.
+
 ## Optional vanity hostname
 
 `chloefans.frikshun.com` is a deferred deployment option, not a separate Chloe product or canonical content origin. If adopted, prefer redirecting it to `https://fans.frikshun.com/chloe` and retain that destination as the canonical URL. This avoids duplicate search indexing, split analytics, cookie ambiguity, and two competing public addresses while preserving easy access to the wider FrikFan experience.
