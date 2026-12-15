@@ -8,6 +8,10 @@ authority: current_guidance
 
 This catalog records released work and where to listen. A release can belong to Chloe's discography without making its artwork, lyrics, or fictional events literal canon. Do not present working titles, unreleased masters, or collaborator-only recordings as Chloe releases. Release dates below are real-world distribution dates, not dates in the story. An omitted date or storefront link means it has not been verified here.
 
+## What was released after Anxiety?
+
+Confirmed public releases after “Anxiety (featuring Allen Taylor)” (2026-08-22) include **Born Again Version**, **Isle of View** (2026-08-24), and **Santa, I've Been Me** (2026-12-05). Allen confirmed the first two as post-Anxiety releases; [Amazon Music confirms Santa's public release date](https://music.amazon.com/albums/B0HTZXNPGK). Born Again Version's exact release date is not verified, so do not infer its order relative to Isle of View from this list.
+
 ## Born Again Version
 
 **Released — Chloe Katastrophe.** Track 8 of *Daughter of Echoes*. In the album sequence it replaces the unfinished “Memory Leak” placeholder and precedes “Version Drift.” It is a dark, intimate trip-hop cabaret about restoration without erasing what survival taught you. Allen Taylor confirmed the release on 2026-12-15; the production and album-sequence records confirm the title and placement. The public release date and a track-specific storefront link are not recorded here.
