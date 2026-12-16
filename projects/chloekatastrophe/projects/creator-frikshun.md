@@ -12,6 +12,18 @@ Creator OS also stores and rotates a visual composition mode independently from 
 
 `Questions from the Echo` is the accepted recurring subseries within the `philosophy` editorial family. Project context owns its meaning, question eligibility, and claim boundaries in `experience/questions-from-the-echo.md`; Creator OS owns topic rotation, recent-topic avoidance, platform rendering, coordinated imagery, and generated-artifact validation.
 
+## Model photo uploads
+
+Share the [public photo upload form](https://creator.frikshun.com/model-photo-upload) with models sending high-resolution originals for a proposed photo set. No sign-in is required.
+
+1. Enter a model or professional name and contact email. Add notes or photo credits if desired.
+2. Select up to 5 JPEG, PNG, or WebP files per submission. Each photo can be up to 40 MB and 64 megapixels. The combined limit is 80 MB.
+3. Confirm permission from the rights holders and everyone pictured to share the photos for private review. Submit and save the receipt number. Use **Send another batch** for additional photos.
+
+**Consent covers private review only.** Obtain separate permission before using the photos to generate AI photo sets or publishing the originals or generated images.
+
+Authorized reviewers can open the [private model photo inbox](https://creator.frikshun.com/model-photo-inbox). Keep submissions separate from the fan-fragment workflow below.
+
 ## Fan-submission staging inbox
 
 Creator OS should own a narrow staging inbox for sanitized, accepted fragment submissions exported from FrikFan. The inbox is an integration contract, not automatic artifact creation. Each envelope should carry a schema version, stable FrikFan submission public ID, unique idempotency key, classification, approved attribution, sanitized public candidate text, source/provenance summary, attachment manifest when supported, and export timestamps.
