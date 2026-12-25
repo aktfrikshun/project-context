@@ -68,6 +68,14 @@ Physical order may change to accommodate component access; follow manufacturer i
 
 - 2026-12-25, step 1: recommend plugging in necessary original modular PSU cables and routing EPS cables before motherboard installation for easier access. No actual installation result confirmed yet.
 
+### Ubuntu installation media and first boot
+
+- Download Ubuntu Server 26.04.1 LTS AMD64 (not Desktop or ARM64) from [Canonical](https://ubuntu.com/download/server).
+- On Mac, use [balenaEtcher](https://etcher.balena.io/) to flash the ISO to the 32GB SanDisk USB. Verify the target device carefully; imaging erases the USB. Eject after flash verification.
+- After successful hardware POST/UEFI checks, connect display, keyboard and Ethernet. Use MSI F11 boot menu to choose UEFI USB. Select Ubuntu Server, DHCP initially, and verify the blank Acer FA300 1TB SSD is the intended install target before confirming any disk changes.
+- Hostname: `frikserver`. Create administrator account; install OpenSSH server. Reboot and remove installer USB. Verify login, network and installed hardware; set up private SSH access and updates next.
+- 2026-12-25: installation instructions issued; ISO download, USB flash, physical assembly and installation are not yet confirmed.
+
 ## References
 
 - [Lian Li LANCOOL 216](https://lian-li.com/product/lancool-216/) (manual download)
