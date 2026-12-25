@@ -49,6 +49,7 @@ FrikShun LLC is developing into a senior-led, AI-accelerated engineering consult
 ## Context map
 
 - [Business plan](business-plan.md)
+- [FrikServer build and application migration](frikserver.md)
 - [Project index](../README.md)
 - [Chloe Katastrophe context](../chloekatastrophe/overview.md), where FrikShun and Chloe-related products intersect
 
