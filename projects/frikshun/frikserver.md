@@ -44,6 +44,30 @@ Inventory based on purchased-component list reviewed November 30; confirm actual
 - Step 1 in progress: unplug RM850x, connect original 24-pin ATX, two CPU EPS 4+4-pin and SATA power for fan hub, mount PSU fan downward toward bottom filter, secure with four screws; route CPU cables behind tray. No AC power until wiring and cooling are checked.
 - Next: prepare motherboard on its cardboard box (CPU, RAM, M.2 SSD, cooler mounting hardware); install board and cooler per manuals, then connect front panel, fans, ATX/EPS power; inspect before first boot.
 
+## Reusable assembly checklist and handoff
+
+Allen requested a resumable build log on 2026-12-25: "continue build" resumes at the first unconfirmed step. Mark completed only after Allen confirms or evidence verifies completion. Record date, observed result, issues and resolution, and tips for the next builds. Use this as a starting checklist for Zammy and Maks; confirm each machine's actual hardware and adapt slot, connector, and cooling instructions from its own manuals.
+
+| Step | Milestone | FrikServer | Zammy | Maks |
+| --- | --- | --- | --- | --- |
+| 1 | Prepare case, fit PSU and route EPS cables | In progress | Not verified | Hardware TBD |
+| 2 | Install AM5 CPU on motherboard | Not started | Not verified | TBD |
+| 3 | Install RAM in correct slot(s) | Not started | Not verified | TBD |
+| 4 | Fit NVMe SSD and motherboard heatsink | Not started | Not verified | TBD |
+| 5 | Prepare cooler mount, apply paste, secure cooler | Not started | Not verified | TBD |
+| 6 | Check ATX standoffs and install motherboard | Not started | Not verified | TBD |
+| 7 | Connect CPU/ATX power, case I/O, fan hub/fans | Not started | Not verified | TBD |
+| 8 | Inspect wiring/cooling and first POST | Not started | Not verified | TBD |
+| 9 | Check UEFI hardware recognition and temperatures | Not started | Not verified | TBD |
+| 10 | Boot installer, verify target SSD, install OS | Not started | Not verified | TBD |
+| 11 | Verify stability, thermals, storage and network | Not started | Not verified | TBD |
+
+Physical order may change to accommodate component access; follow manufacturer instructions and document the actual sequence. FrikServer then proceeds to secure remote access and application migration. Do not assume all sibling builds share the same components or operating system.
+
+### Findings log
+
+- 2026-12-25, step 1: recommend plugging in necessary original modular PSU cables and routing EPS cables before motherboard installation for easier access. No actual installation result confirmed yet.
+
 ## References
 
 - [Lian Li LANCOOL 216](https://lian-li.com/product/lancool-216/) (manual download)
