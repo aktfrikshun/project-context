@@ -42,6 +42,12 @@ For Rodnoy Dom, the archive records release promotion on 2026-07-19; a later soc
 
 [Spotify artist](https://open.spotify.com/artist/0B3VFuNBg5R9INyh7QQam3) · [Apple Music artist](https://music.apple.com/us/artist/chloe-katastrophe/6787805616) · [Amazon Music artist](https://music.amazon.com/artists/B0H7RBD1SF/chloe-katastrophe) · [YouTube music playlist](https://www.youtube.com/playlist?list=PLKqeD7OkP6UE) · [FrikShun Music Archive](https://www.frikshun.com/archives/chloe-katastrophe/site/music.html).
 
+## Official artifact retrieval
+
+For published audio, cover artwork, videos, track records and public lyric pages, start at the [FrikShun music artifact index](https://github.com/aktfrikshun/frikshun_marketing/blob/main/archives/chloe-katastrophe/music/README.md). For authenticated internal creative work, the [private Chloe music vault](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music) holds versioned masters, approved lyric inputs and recovered drafts, artwork and video packages, and a checksum-backed [artifact manifest](https://github.com/aktfrikshun/chloe-katastrophe/blob/main/music/catalog.json). The public Ask Chloe app must not expose or retrieve private files or private conversations. If an assistant lacks authorized vault access, report the limitation instead of guessing.
+
+These private production records are not release authorization. Only the public release catalog establishes release status. No newly archived unreleased work is added to this public list. Never substitute an unverified writing draft or video subtitle file for the recorded lyric transcript. File names and audio duration alone do not establish release identity; use version-specific provenance and verified audio-video matches.
+
 ## Maintenance
 
 For each new release or distinct publicly released version, record the exact title and credit, verified date and edition, and at least one public URL when available. Keep internal identifiers, rights settings, split sheets, and drafts in the private release workflow. Ask Chloe can retrieve this public-safe identity document after the matching canon index is refreshed.
