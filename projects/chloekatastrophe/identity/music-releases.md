@@ -10,7 +10,7 @@ This catalog records released work and where to listen. A release can belong to 
 
 ## What was released after Anxiety?
 
-Confirmed public releases after “Anxiety (featuring Allen Taylor)” (2026-08-22) include **Born Again Version**, **Isle of View** (2026-08-24), and **Santa, I've Been Me** (2026-12-05). Allen confirmed the first two as post-Anxiety releases; [Amazon Music confirms Santa's public release date](https://music.amazon.com/albums/B0HTZXNPGK). Born Again Version's exact release date is not verified, so do not infer its order relative to Isle of View from this list.
+Confirmed public releases after “Anxiety (featuring Allen Taylor)” (2026-08-22) include **Born Again Version**, **Isle of View** (2026-08-24), **Enough** (public YouTube premiere 2026-09-20), and **Santa, I've Been Me** (2026-12-05). Allen confirmed the first two as post-Anxiety releases; [Amazon Music confirms Santa's public release date](https://music.amazon.com/albums/B0HTZXNPGK). Born Again Version's exact release date is not verified, so do not infer its order relative to Isle of View from this list.
 
 ## Born Again Version
 
@@ -23,6 +23,10 @@ Confirmed public releases after “Anxiety (featuring Allen Taylor)” (2026-08-
 ## Anxiety (featuring Allen Taylor)
 
 **Released — Chloe Katastrophe featuring Allen Taylor, 2026-08-22.** The [Amazon Music release](https://music.amazon.ca/tracks/B0HG61ZZ72) is the 5:11 duet. The production record calls it “Anxiety (Duet Version)”; the public listing uses the featuring credit. Do not conflate it with the earlier solo production master.
+
+## Enough
+
+**Released — Chloe Katastrophe; lyrics by Allen Taylor.** [Public YouTube premiere](https://www.youtube.com/watch?v=qxSY0CjHUmM) on **2026-09-20** (10:07). Confirmed by Allen Taylor and YouTube Studio on 2026-12-28. The track examines addiction, enabling, and the moment love must become a boundary. The latest written lyrics were designated official by Allen on 2026-12-28; they are a later revision, not a verified transcript of the premiered September performance. The official lyrics and production assets are in the authorized private package. Other storefront availability is not independently verified.
 
 ## Santa, I've been me
 
