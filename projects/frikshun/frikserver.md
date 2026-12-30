@@ -2,7 +2,7 @@
 title: FrikServer build and application migration
 status: active
 owners: [Allen Taylor]
-last_reviewed: 2026-12-25
+last_reviewed: 2026-12-30
 tags: [infrastructure, ubuntu, deployment, ci-cd, hardware, frikserver]
 ---
 
@@ -40,9 +40,14 @@ Inventory based on purchased-component list reviewed November 30; confirm actual
 
 ## Build progress
 
+**2026-12-30 — base build complete:** Allen assembled, powered on, reassembled the case and booted Ubuntu Server 26.04.1 LTS, then installed the full Ubuntu desktop (GNOME) for browser automation, remote administration and media creation. Initial no-power triage identified the missing PSU-side 10-pin half of the original 24-pin ATX harness and an unseated F_PANEL connection; both corrected. Idle CPU temperature reported ~44–46°C. LVM root volume expanded; live read-only SSH check confirms 936G root filesystem, 880G available, 29GiB OS-visible RAM (original parts allocation was 16GB; physical DIMM configuration not independently verified), wired network up, SSH/Avahi/GDM active. Ubuntu Pro reports ESM Apps, ESM Infra and Livepatch enabled; no pending apt updates at check. Chrome stable installed. Passwordless SSH confirmed; LAN mDNS `frikserver.local` resolves despite DHCP lease change. Do not store IPs, MAC addresses, SSH keys or credentials in this context repository.
+
+**Resume here:** Media tools (FFmpeg, GIMP, Inkscape, Audacity, OBS Studio, Kdenlive) installation simulated successfully; Allen to run apt install in his existing authenticated SSH session. Installation not yet verified. Native ChatGPT/Codex Linux desktop is available in public preview for Ubuntu 26.04; install from official download page. Muse Linux desktop installer not yet verified; web app is fallback. Confirm DHCP reservation on actual router, secure remote access via Tailscale, and verify cold boot/headless operation before deploying Coolify. No production migration yet.
+
+
 - 2026-12-25: hardware inventory and production migration goal recorded. Physical assembly beginning; no components yet confirmed installed.
-- Step 1 in progress: unplug RM850x, connect original 24-pin ATX, two CPU EPS 4+4-pin and SATA power for fan hub, mount PSU fan downward toward bottom filter, secure with four screws; route CPU cables behind tray. No AC power until wiring and cooling are checked.
-- Next: prepare motherboard on its cardboard box (CPU, RAM, M.2 SSD, cooler mounting hardware); install board and cooler per manuals, then connect front panel, fans, ATX/EPS power; inspect before first boot.
+- Original step 1 instructions (completed): unplug RM850x, connect original 24-pin ATX, two CPU EPS 4+4-pin and SATA power for fan hub, mount PSU fan downward toward bottom filter, secure with four screws; route CPU cables behind tray. No AC power until wiring and cooling are checked.
+- Original next step (completed): prepare motherboard on its cardboard box (CPU, RAM, M.2 SSD, cooler mounting hardware); install board and cooler per manuals, then connect front panel, fans, ATX/EPS power; inspect before first boot.
 
 ## Reusable assembly checklist and handoff
 
@@ -50,17 +55,17 @@ Allen requested a resumable build log on 2026-12-25: "continue build" resumes at
 
 | Step | Milestone | FrikServer | Zammy | Maks |
 | --- | --- | --- | --- | --- |
-| 1 | Prepare case, fit PSU and route EPS cables | In progress | Not verified | Hardware TBD |
-| 2 | Install AM5 CPU on motherboard | Not started | Not verified | TBD |
-| 3 | Install RAM in correct slot(s) | Not started | Not verified | TBD |
-| 4 | Fit NVMe SSD and motherboard heatsink | Not started | Not verified | TBD |
-| 5 | Prepare cooler mount, apply paste, secure cooler | Not started | Not verified | TBD |
-| 6 | Check ATX standoffs and install motherboard | Not started | Not verified | TBD |
-| 7 | Connect CPU/ATX power, case I/O, fan hub/fans | Not started | Not verified | TBD |
-| 8 | Inspect wiring/cooling and first POST | Not started | Not verified | TBD |
-| 9 | Check UEFI hardware recognition and temperatures | Not started | Not verified | TBD |
-| 10 | Boot installer, verify target SSD, install OS | Not started | Not verified | TBD |
-| 11 | Verify stability, thermals, storage and network | Not started | Not verified | TBD |
+| 1 | Prepare case, fit PSU and route EPS cables | Complete | Not verified | Hardware TBD |
+| 2 | Install AM5 CPU on motherboard | Complete | Not verified | TBD |
+| 3 | Install RAM in correct slot(s) | Complete | Not verified | TBD |
+| 4 | Fit NVMe SSD and motherboard heatsink | Complete | Not verified | TBD |
+| 5 | Prepare cooler mount, apply paste, secure cooler | Complete | Not verified | TBD |
+| 6 | Check ATX standoffs and install motherboard | Complete | Not verified | TBD |
+| 7 | Connect CPU/ATX power, case I/O, fan hub/fans | Complete | Not verified | TBD |
+| 8 | Inspect wiring/cooling and first POST | Complete | Not verified | TBD |
+| 9 | Check UEFI hardware recognition and temperatures | Complete | Not verified | TBD |
+| 10 | Boot installer, verify target SSD, install OS | Complete | Not verified | TBD |
+| 11 | Verify stability, thermals, storage and network | Initial checks complete; load/stability test pending | Not verified | TBD |
 
 Physical order may change to accommodate component access; follow manufacturer instructions and document the actual sequence. FrikServer then proceeds to secure remote access and application migration. Do not assume all sibling builds share the same components or operating system.
 
