@@ -77,11 +77,11 @@ Prepared fresh isolated local clones, not live/dirty development checkouts. Stat
 | Repository | Staging commit | CI run |
 | --- | --- | --- |
 | frikserver-smoke | f4135461 | 52838685369 |
-| smart-list | c4eb4af0 | 52836349842 |
+| smart-list | ee11ab22 | 52842382494 |
 | frikfan | 28da705f | 52836348415 |
-| wayfinder | a9d9045d | 52836355247 |
-| creator_frikshun | 59d127af | 52836370150 |
-| chlokat_frikshun | 78f8986d | 52836369735 |
+| wayfinder | 5cdb81a8 | 52842601907 |
+| creator_frikshun | 94940e68 | 52842588939 |
+| chlokat_frikshun | 512f44d9 | 52842594363 |
 | fathom | 07d94bf5 | 52837102309 |
 | chloe-live | f982b271 | 52837327171 |
 | one-chloe-gateway (synthetic tests only) | 9c11a462 | 52837942962 |
@@ -100,6 +100,8 @@ Common outbound-only CI-to-Coolify pilot: `frikserver-smoke` staging branch `dep
 20:58–21:00 UTC: reviewed the exact installed Coolify v4.7.13 public source and scope tests; confirmed resource-scoped token, POST `/api/v1/deploy`, `settings.is_auto_deploy_enabled`, digest tag format and IP-specific port mappings passed to Compose. Updated staging reconciler to reject a different build pack, wrong image/resource, auto-deploy, configured domain or non-loopback binding; all 10 tests pass on both Mac and Ubuntu. Corrected smoke commit and workflow listed above. Staged `~/Downloads/frikserver-deploy-install.sh` (SHA-256 `5ee08b1a13df3a80c207f4fbd38c009ba5985981b3fdcae1a490879d81d13189`) without running: requires GitHub credential setup and exact disposable smoke UUID; prompts locally for scoped Coolify token, verifies it sees only that app and cannot list servers, requires exact image, no domain, disabled auto-deploy and single approved loopback mapping, encrypts token locally, installs dedicated no-login/no-Docker service account and root-owned receiver. Installs dry-run oneshot only, no timer or apply flag. Script syntax and candidate SHA verified on host; actual live API and deployment/rollback remain untested. No credentials entered yet at last host check.
 
 21:00–21:03 UTC: reopened Chrome on FrikServer and confirmed signed-in local Coolify dashboard. Created a new `FrikServer CI staging` project, renamed its initial empty environment `staging`, created `frikserver-ci-smoke` as a stopped Docker Image resource using the expected GHCR image/current staging commit placeholder. Removed Coolify's generated domain without modifying DNS; verified no domains/active proxy labels. Saved one loopback-only port mapping, enabled HTTP `/healthz` on container port 80 with expected 200, and capped CPU 0.25 / memory and combined swap 128 MB. No image started, no deployments or network exposure. Existing smoke project remains untouched. Coolify instance API disabled by default. Enabling it is separate security-sensitive setting; asked Allen for explicit approval (authenticated API would be reachable only on existing private management access). Await API approval, local GitHub and exact-resource Coolify token provisioning; verify settings through scoped API before real smoke deployment. 21:06 UTC installer revised to disable an inherited auto-deploy flag only if true and only after verifying exact resource identity, no domain, loopback mapping and single-resource token scope; explicit instant deploy false. Updated checksum above. No installation or API modification yet.
+
+21:20–21:23 UTC: Allen surfaced a GitGuardian Generic Password warning on original SmartList staging commit `c4eb4af0`. Inspected exact commit and verified the two occurrences were the same explicitly disposable CI PostgreSQL fixture used exclusively within an internal Docker network on a GitHub-hosted runner; no matching literal in the parent tracked tree, no live DB credential or production service involved. Replaced with fresh cryptographically random masked runner-local password on every run and passed via environment, never fixed in Git. Audited other staging workflows and made equivalent changes for Creator, ChloKat archive, and Wayfinder (Wayfinder tests now create an ephemeral PostgreSQL container bound only to runner loopback; fresh synthetic webhook/API fixtures; generated smoke secret masked). YAML, shell syntax and diff checks passed across all four; pushed only their staging branches. Latest runs and commits above, four superseded workflows confirmed cancelled. At 21:22 UTC new runs queued/pending; actual container tests remain pending. Historic GitGuardian report has not been dismissed; no live credential rotation needed for the CI fixture. No production state or access changed.
 
 ## Reusable assembly checklist and handoff
 
