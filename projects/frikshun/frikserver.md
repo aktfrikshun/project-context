@@ -123,6 +123,20 @@ Allen requested RDP test from Apptegy MacBook; independently confirmed LAN acces
 
 - **2026-12-30 23:20 UTC — final scheduled CI check:** all nine exact staging runs still await GitHub-hosted runners (smoke and Creator pending; remaining seven queued). [GitHub status](https://www.githubstatus.com/) at 22:56 UTC confirmed the mitigation continues to roll out and runner start delays persist; no passing CI receipt, image deployment, timer or production migration verified. Scheduled watch finished; resume by checking the exact current staging heads/runs above before using the isolated smoke apply script. No automatic deployment.
 
+- **2026-12-31 00:54 UTC — GitHub Actions recovery and smoke success:** Allen asked for status at 00:52 UTC. GitHub Actions runner incident resolved. All original nine runs terminal: FrikFan, Wayfinder, Fathom and One Chloe Gateway passed; five failed. Verified CI test/build/health, GHCR push and downloaded exact receipt JSON for the three application images below (One Chloe synthetic tests only, no image). Staging-only corrections: smoke bounded startup readiness retry (connection reset reproduced before exact revision response; strict resource, identity, digest and receipt checks preserved), SmartList CI-only `zip` dependency for spreadsheet tests, Creator SDK mock credential-chain test fixtures, archive empty app-owned schema baseline, Chloe Live browser HTML vs JSON owner gate content-negotiation assertions (actual authentication unchanged). Corrected smoke CI passed all gates, exact immutable digest receipt downloaded and verified. The existing private apply script may now be run by Allen himself; no deploy or timer enabled by Anna. Four app retests running; no production traffic, data, credentials, main/develop or DNS changes. Follow-up monitor tracks corrected heads. 
+   
+| Repository | Latest verified staging commit | Run | Result / published image digest |
+| --- | --- | --- | --- |
+| frikserver-smoke | 95b7ce1472c16a4f40f421287da4c8cf2f323fd7 | 52874193133 | Passed; sha256:d0e1b70f607b014b369632f5f8ef936fcce35f3dfc8bc4c26ed3e420a8261be4 |
+| frikfan | 28da705fbc57f1808e07a32282ef73b9f118bc7f | 52836348415 | Passed; sha256:19890eedb50c680bf2e54431b7cbd233a313e4a83fbec2e55f2f55a0cbf84176 |
+| wayfinder | 5cdb81a8277cd856359364a2f4e514d3a9345bd6 | 52842601907 | Passed; sha256:27ad85e9b66d541586eca1dc0d9a02df73bc721eb4c71ba081f348d5a3f00b14 |
+| fathom | 07d94bf5b65ab082a0de2e1c07291c6dd63c4dbf | 52837102309 | Passed; sha256:14ffaa12e049c1d8c90eb55c342aa439b2a9ecf2a768522e7a1da0a19d35a163 |
+| one-chloe-gateway | 9c11a4626738a6e3e1395a1648178eb116c05a0b | 52837942962 | Synthetic tests passed; no image/deploy |
+| smart-list | 619e405c3c81df5262d7052987d1abf526f78861 | 52874152492 | Retest running |
+| creator_frikshun | 8a37bc15561f50943823395405d0c1f9d89b1579 | 52874195397 | Retest running |
+| chlokat_frikshun | 04d062f42ab86728a4a717fcb5c28ec4de56c3fb | 52874198885 | Retest running |
+| chloe-live | ef4ad380dcb6747d8d1d4da5a2aaba763cad34c4 | 52874190939 | Retest running |
+
 ## Reusable assembly checklist and handoff
 
 Allen requested a resumable build log on 2026-12-25: "continue build" resumes at the first unconfirmed step. Mark completed only after Allen confirms or evidence verifies completion. Record date, observed result, issues and resolution, and tips for the next builds. Use this as a starting checklist for Zammy and Maks; confirm each machine's actual hardware and adapt slot, connector, and cooling instructions from its own manuals.
