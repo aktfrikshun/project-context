@@ -137,6 +137,19 @@ Allen requested RDP test from Apptegy MacBook; independently confirmed LAN acces
 | chlokat_frikshun | 04d062f42ab86728a4a717fcb5c28ec4de56c3fb | 52874198885 | Retest running |
 | chloe-live | ef4ad380dcb6747d8d1d4da5a2aaba763cad34c4 | 52874190939 | Retest running |
 
+- **2026-12-31 00:57 UTC — first isolated CI-to-Coolify deployment verified:** Allen ran the staged one-shot smoke apply locally and confirmed completion. Independent strict-host-key SSH verified exact expected `frikserver-smoke 95b7ce1472c16a4f40f421287da4c8cf2f323fd7` HTTP body, loopback-only 18090 listener, Coolify health HTTP 200, Docker/Tailscale/SSH active, transient apply service successful and no deploy timer. Root-only Docker runtime metadata was not independently readable without local sudo; apply script includes the exact digest gate. No public port or production deployment. Next rehearse second passing disposable revision and rollback to the known original digest before enabling a deployment timer or expanding scope.
+
+- **00:58 UTC — application CI retests:** Creator and ChloKat archive and Chloe Live passed, verified tests/HTTP gate, immutable image publication and downloadable receipt contents. Creator includes 208 tests, archive isolated PostgreSQL test and real HTTP endpoint/home smoke, Chloe Live synthetic tests and browser owner redirect/JSON 401 gates. SmartList prior second run `619e405c3c81df5262d7052987d1abf526f78861` run 52874152492 passed 220 tests, 1667 assertions, RuboCop and Brakeman; Bundler Audit blocked on 13 real dependency advisories. Staging-only lockfile updates, including explicit required image_processing v2 backend gems, resolved advisory check against fresh official database, no production changes. New SmartList retest in progress.
+
+| Repository | Latest staging commit | Run | Current status / immutable image digest |
+| --- | --- | --- | --- |
+| creator_frikshun | 8a37bc15561f50943823395405d0c1f9d89b1579 | 52874195397 | Passed; sha256:4fb068bf43547f8b711ba09c2ce56482dc33971e103eab3a5a68b3251233ba80 |
+| chlokat_frikshun | 04d062f42ab86728a4a717fcb5c28ec4de56c3fb | 52874198885 | Passed; sha256:00ec9380e33a034800722df453eefaa28b2ea6819991904d19eec13c1368b730 |
+| chloe-live | ef4ad380dcb6747d8d1d4da5a2aaba763cad34c4 | 52874190939 | Passed; sha256:81481aad43f07639dd1a6e1047780d757a3937de13370871bdba32451cc48d51 |
+| smart-list | a2370a41a810f3f382fca8a6f3fbe4e74fa7ce8f | 52874773781 | Retest in progress after dependency security remediation |
+
+Eight of nine workflows green; only SmartList latest retest pending. Production remains on prior hosting; user-specific data, credentials, branch deployment automation and public cutover remain separate tasks.
+
 ## Reusable assembly checklist and handoff
 
 Allen requested a resumable build log on 2026-12-25: "continue build" resumes at the first unconfirmed step. Mark completed only after Allen confirms or evidence verifies completion. Record date, observed result, issues and resolution, and tips for the next builds. Use this as a starting checklist for Zammy and Maks; confirm each machine's actual hardware and adapt slot, connector, and cooling instructions from its own manuals.
