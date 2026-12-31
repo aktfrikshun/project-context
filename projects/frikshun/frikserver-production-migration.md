@@ -48,6 +48,11 @@ Mac metadata: ~9.13 GB GeoPackage, auth invite SQLite, Google client/owner/sessi
 ### One Chloe Gateway
 Synthetic CI passed only. Need separate security/scoped access review, image publishing, restore/revocation and authorization-bound public/private canon checks before deployment.
 
+## Additional verified personal Mac origin metadata (03:25–03:27 UTC)
+
+- Shared ingress Caddyfile configured with SmartList 127.0.0.1:5080, Fathom 8767, Chloe Live 5090 and catch-all local upstream 5060; listening process cwd confirms 5080 current SmartList release, 5090 current Chloe Live release and 5060 ~/src/frikfan. Wayfinder listener 5070, Creator 5050; local Docker PostgreSQL listeners 5432 and 54329, actual app DB targeting still unverified. Fathom internal auth/parcel listeners 8769/8768 as above. No ingress changes.
+- **FrikFan discrepancy:** Mac launch agent explicitly configured RAILS_ENV=development. Local repo db/development.sqlite3 exists (~995 KB); /data is absent. Thus do not assume four production SQLite DBs or Fly production source: verify actual serving process DB before migration. Public fans.frikshun.com/up and smart-list.frikshun.com/up return 200; local FrikFan, SmartList and Wayfinder /up return 200. Chloe Live public / returns 401 (auth gate), /up returns 404; local /up returns 403. This is not evidence of downtime and is another reason to reconcile current source/API before promoting staged image. Public DNS/origin chain still to be confirmed before any routing change.
+
 ## Next action / decision boundaries
 
 - Read-only production metadata and branch parity checks for every app; then build and test fixed-template private Compose receipt pilot, no production release or credentials yet. Source mismatch must be resolved before production promotion.
